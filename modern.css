@@ -245,3 +245,5 @@ footer{background:transparent!important;border-top:none!important;backdrop-filte
 .mobile-drawer a[href="./support.html"]{color:var(--wine)!important;}
 .mobile-drawer a[href="./support.html"]::before{color:var(--rose)!important;font-size:18px!important;}
 .lt[style*="border-top"]{border-top:none!important;}
+.nav-links a[href="./support.html"].active{background:var(--ink)!important;color:#fff!important;}
+.nav-links a[href="./support.html"].active::before{color:#F2A9C4!important;}
