@@ -25,7 +25,8 @@
 <meta name="twitter:description" content="기븐미니스트리 공지사항 — 예배 일정, 프로젝트 소식, 모집 안내 등 새로운 소식을 전합니다.">
 <meta name="twitter:image" content="https://givenministry.com/og-image.jpg?v=2">
 
-<link rel="stylesheet" href="./style.css?v=font3">
+<link rel="stylesheet" href="./style.css?v=m1">
+<link rel="stylesheet" href="./modern.css?v=m1">
 <style>
 .news-item{padding:32px 0;border-bottom:1px solid var(--bdr);display:flex;gap:32px;align-items:flex-start;transition:background 0.2s;cursor:pointer;}
 .news-item:hover{background:rgba(var(--acc-rgb),0.03);}
@@ -87,7 +88,6 @@
 
 <div class="page-header">
   <div class="container">
-    <span class="label">공지사항 · NOTICE</span>
     <h1 class="page-title">소식과 <em>공지</em></h1>
   </div>
 </div>
@@ -131,7 +131,7 @@
 
     <div class="yn-order" data-fade="">
       <div>
-        <span class="label">ORDER OF WORSHIP · 창립감사예배 순서</span>
+        <span class="label">창립감사예배 순서</span>
         <ul class="yn-order-list">
           <li><b>예배의 부름</b><span>박군오 목사 · 예능교회</span></li>
           <li><b>찬양</b><span>신수진 목사 · 새노래교회</span></li>
@@ -162,7 +162,7 @@
 <!-- PAST NOTICES -->
 <section class="lt">
   <div class="container-sm">
-    <span class="label" data-fade="">지난 공지 · ARCHIVE</span>
+    <span class="label" data-fade="">지난 공지</span>
     <div class="board" data-fade="">
       <div class="board-head"><span class="b-no">번호</span><span class="b-title">제목</span><span class="b-date">날짜</span></div>
       <ul class="board-list" id="boardList"></ul>
@@ -272,5 +272,6 @@ var PAST_NOTICES = [
 })();
 </script>
 <script src="./given-signal.js?v=1"></script>
+<script src="./modern.js?v=m1"></script>
 </body>
 </html>
