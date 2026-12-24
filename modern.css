@@ -210,3 +210,4 @@ footer{background:transparent!important;border-top:none!important;backdrop-filte
 .filter-btn{border-radius:999px!important;font-weight:600!important;letter-spacing:0!important;}
 .news-item{border-radius:var(--r-md)!important;}
 .collab-badge,.region-tag{border-radius:999px!important;font-weight:700!important;letter-spacing:0!important;}
+:is(h1,h2,h3,h4,.section-title,.page-title,.cta-title,.m-hero-title,.area-title,.do-title) :is(em,span,b,strong,i,br){font-family:inherit!important;}
